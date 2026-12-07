@@ -1,0 +1,20 @@
+// Breakpoints and shared sizes. Colours live as CSS variables in global.scss.
+$bp-phone: 600px;
+$bp-tablet: 900px;
+$content-max: 1200px;
+
+@mixin phone {
+  @media (max-width: $bp-phone) { @content; }
+}
+@mixin tablet-down {
+  @media (max-width: $bp-tablet) { @content; }
+}
+
+// Frosted glass panel used across sections
+@mixin glass {
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}

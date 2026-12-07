@@ -1,0 +1,15 @@
+@use '@/styles/sass/variables' as *;
+
+.footer { border-top: 1px solid var(--line); color: var(--faint); font-size: 14px; }
+.inner {
+  max-width: $content-max;
+  margin: 0 auto;
+  padding: 28px max(5vw, 16px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  justify-content: space-between;
+}
+@media (min-width: 1300px) { .inner { padding-inline: 0; } }
+.inner a { color: var(--ink); font-weight: 500; text-decoration: none; }
+.inner a:hover { color: var(--aqua); }

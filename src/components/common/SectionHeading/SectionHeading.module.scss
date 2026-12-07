@@ -1,0 +1,15 @@
+@use '@/styles/sass/variables' as *;
+
+.heading { margin-bottom: clamp(36px, 5vw, 64px); max-width: 760px; }
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: var(--aqua);
+  font-size: 15px;
+  font-weight: 500;
+}
+.label span { width: 28px; height: 2px; background: var(--grad); border-radius: 2px; }
+.heading h2 { font-size: clamp(38px, 5.6vw, 68px); font-weight: 700; }
+.intro { margin-top: 18px; color: var(--muted); font-size: clamp(17px, 1.6vw, 19px); max-width: 56ch; }

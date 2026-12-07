@@ -1,0 +1,20 @@
+.art { display: block; width: 100%; height: 100%; }
+.panel { fill: rgba(255, 255, 255, 0.05); stroke: rgba(255, 255, 255, 0.12); }
+.panelLit { fill: rgba(46, 230, 214, 0.07); stroke-width: 1.5; }
+.head { fill: rgba(255, 255, 255, 0.06); }
+.rule { stroke: rgba(255, 255, 255, 0.08); }
+.bar { fill: rgba(255, 255, 255, 0.14); }
+.line { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.wire { fill: none; stroke: rgba(255, 255, 255, 0.14); stroke-width: 2; }
+.pulse { fill: none; stroke-width: 2.5; stroke-dasharray: 14 200; animation: dash 2.4s linear infinite; }
+.label { fill: #9aa3bd; font: 600 18px 'Geist Mono', monospace; }
+.orbit { fill: none; stroke: #5fe3ff; stroke-width: 1.5; }
+.atom { animation: spin 10s linear infinite; transform-box: fill-box; transform-origin: center; }
+.dot { animation: glow 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.typing { fill: #9aa3bd; animation: bounce 1.2s ease-in-out infinite; }
+.grow { transform-box: fill-box; transform-origin: bottom; animation: grow 2.8s ease-in-out infinite alternate; }
+@keyframes dash { to { stroke-dashoffset: -214; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes glow { 50% { transform: scale(1.35); opacity: 0.7; } }
+@keyframes bounce { 50% { transform: translateY(-5px); fill: #2ee6d6; } }
+@keyframes grow { from { transform: scaleY(0.6); } }
